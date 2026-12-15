@@ -94,6 +94,13 @@ const silverSponsors: SponsorLogo[] = [
     width: 250,
     height: 200,
   },
+  {
+    name: "Relativity Space",
+    href: "https://www.relativityspace.com/",
+    src: "/sponsor/2027/silver/relativity-space-logo-white.png",
+    width: 230,
+    height: 66,
+  },
 ];
 
 const bronzeSponsors: SponsorLogo[] = [
@@ -222,6 +229,20 @@ const bronzeSponsors: SponsorLogo[] = [
     src: "/sponsor/2027/bronze/fabworks-white.png",
     width: 190,
     height: 40,
+  },
+  {
+    name: "Raising Cane's",
+    href: "https://www.raisingcanes.com/",
+    src: "/sponsor/2027/bronze/raising-canes-logo-white.png",
+    width: 160,
+    height: 85,
+  },
+  {
+    name: "Smith Machine & Tool",
+    href: "https://www.smithmachineandtool.com/",
+    src: "/sponsor/2027/bronze/smith-machine-tool-logo-white.png",
+    width: 170,
+    height: 90,
   },
 ];
 
